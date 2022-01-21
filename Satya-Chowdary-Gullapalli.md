@@ -1,7 +1,7 @@
 **Thursday, January 20, 2022 :** </br>
 I have closed the milestone 1 with adding suitable comments to it, i.e. Set Group Repo/Milestones/Wiki. I have created an issue in milestone 2 and resolved them by adding suitable comments to it. Then I have updated the work that I've done on my personal wiki page.
 
-**Wednesday, January 18, 2022 :** </br>
+**Tuesday, January 18, 2022 :** </br>
 I have worked on describing the project and its purpose in wiki page. I created my own personal wiki page and added some content to it. I have made few commits along with my teammate in the group repo. 
 
 
