@@ -1,3 +1,6 @@
+**Monday, January 24, 2022 :** </br>
+I created the RFP.md file in the main branch and also updated the purpose, vision and functional requirements of the project. Then I have updated all the work that I've done today on my personal wiki page.
+
 **Thursday, January 20, 2022 :** </br>
 I have closed the milestone 1 with adding suitable comments to it, i.e. Set Group Repo/Milestones/Wiki. I have created an issue in milestone 2 and resolved them by adding suitable comments to it. Then I have updated the work that I've done on my personal wiki page.
 
