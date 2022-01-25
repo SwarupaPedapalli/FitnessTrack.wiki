@@ -1,3 +1,5 @@
+**Monday, January 24, 2022:** </br> I worked on User Interface images and ER diagram. Added those images to the RFP.
+
 **Thursday, January 20, 2022:** </br> I Worked on the milestone 2, updating my personal work log.
 
 **Tuesday, January 18, 2022:** </br> I created a group repo, and I worked on writing README ,created a personal wiki page where I wrote about myself and linked to the group organization. And I updated all the 11 milestones that are required for this project. 
