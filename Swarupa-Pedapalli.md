@@ -1,3 +1,5 @@
+**Saturday, January 26, 2022:** </br> I worked on updating RFP, added screen flow 
+
 **Monday, January 24, 2022:** </br> I worked on User Interface images and ER diagram. Added those images to the RFP.
 
 **Thursday, January 20, 2022:** </br> I Worked on the milestone 2, updating my personal work log.
