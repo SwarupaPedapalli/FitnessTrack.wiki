@@ -1,3 +1,18 @@
+**Friday, February 4, 2022:** </br>
+Generated Swagger API, Javadoc
+
+**Thursday, February 3, 2022:** </br>
+Worked on milestone -Start Documentation Sites where I worked on HTML,CSS.
+
+**Saturday, January 29, 2022:** </br>
+Helped one my friend to resolve the errors in auth0 test node.
+
+**Friday, January 28, 2022:** </br>
+ I successfully set up auth0 and deployed it to Heroku.
+
+**Thursday, January 27, 2022:** </br> 
+Today I worked on Auth0, Heroku deployment, and Auth0 configuration. Set the Auth0 Configuration Variables
+
 **Monday, January 24, 2022 :** </br>
 I created the RFP.md file in the main branch and also updated the purpose, vision and functional requirements of the project.
 
