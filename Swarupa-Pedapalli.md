@@ -1,3 +1,5 @@
+**Thursday, February 3, 2022:** I've dealt with data handlers, models, style sheets and HTML.
+
 **Friday, January 28, 2022:** I successfully set up auth0 and deployed it to Heroku.
 
 **Thursday, January 27, 2022:** Today I worked on Auth0, Heroku deployment, and Auth0 configuration. Set the Auth0 Configuration Variables
