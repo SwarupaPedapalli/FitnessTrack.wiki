@@ -1,6 +1,6 @@
-Friday, January 28, 2022,: I successfully set up auth0 and deployed it to Heroku.
+**Friday, January 28, 2022:** I successfully set up auth0 and deployed it to Heroku.
 
-Thursday, January 27, 2022,: Today I worked on Auth0, Heroku deployment, and Auth0 configuration. Set the Auth0 Configuration Variables
+**Thursday, January 27, 2022:** Today I worked on Auth0, Heroku deployment, and Auth0 configuration. Set the Auth0 Configuration Variables
 
 **Saturday, January 26, 2022:** </br> I worked on updating RFP, added screen flow 
 
