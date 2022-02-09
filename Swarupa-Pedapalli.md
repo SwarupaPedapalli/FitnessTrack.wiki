@@ -1,4 +1,4 @@
-**Thursday, February 3, 2022:** I've dealt with data handlers, models, style sheets and HTML.
+**Thursday, February 3, 2022:** I've dealt with models, style sheets and HTML.
 
 **Friday, January 28, 2022:** I successfully set up auth0 and deployed it to Heroku.
 
