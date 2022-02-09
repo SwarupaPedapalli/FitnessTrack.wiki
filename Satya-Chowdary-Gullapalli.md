@@ -1,6 +1,3 @@
-**Friday, February 4, 2022:** </br>
-Generated Swagger API, Javadoc
-
 **Thursday, February 3, 2022:** </br>
 Worked on milestone -Start Documentation Sites where I worked on HTML,CSS.
 
