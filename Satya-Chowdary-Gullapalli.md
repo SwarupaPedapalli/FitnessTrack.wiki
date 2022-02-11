@@ -1,5 +1,9 @@
 **Thursday, February 10, 2022:** </br>
-Worked on swagger
+Worked on swagger and created a swagger project repo.
+
+**Friday, February 4, 2022:** </br>
+I created a separate project repo and hosted a site for fitness track doc. 
+
 **Thursday, February 3, 2022:** </br>
 Worked on milestone -Start Documentation Sites where I worked on HTML,CSS.
 
