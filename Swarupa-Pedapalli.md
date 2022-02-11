@@ -1,3 +1,5 @@
+**Wednesday, February 9, 2022:** I've have done the test coverage for the project fitness track.
+
 **Thursday, February 3, 2022:** I've dealt with models, style sheets and HTML.
 
 **Friday, January 28, 2022:** I successfully set up auth0 and deployed it to Heroku.
