@@ -1,3 +1,18 @@
+**Thursday, February 24, 2022:** </br>
+Added codacy Badge , and gone through google analytics.
+
+**Wednesday, February 23, 2022:** </br>
+Worked on few errors locally and pushed the project to github repo.
+
+**Friday, February 18, 2022:** </br>
+Worked on the Google analytics, and codacy along with my teammate.
+
+**Thursday, February 17, 2022:** </br>
+Worked on fixing few errors locally. Worked on the pipelines in heroku and github actions
+
+**Monday, February 14, 2022:** </br>
+Tried out how to add auth0 to our .net project.
+
 **Thursday, February 10, 2022:** </br>
 Worked on swagger and created a swagger project repo.
 
