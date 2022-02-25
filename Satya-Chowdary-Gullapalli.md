@@ -16,6 +16,9 @@ Tried out how to add auth0 to our .net project.
 **Thursday, February 10, 2022:** </br>
 Worked on swagger and created a swagger project repo.
 
+**Tuesday, February 8, 2022:** </br>
+Worked on generating a swagger doc.
+
 **Friday, February 4, 2022:** </br>
 I created a separate project repo and hosted a site for fitness track doc. 
 
