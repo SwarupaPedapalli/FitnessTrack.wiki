@@ -13,6 +13,9 @@ Worked on fixing few errors locally. Worked on the pipelines in heroku and githu
 **Monday, February 14, 2022:** </br>
 Tried out how to add auth0 to our .net project.
 
+**Saturday, February 12, 2022:** </br>
+Worked on sorting out few errors locally.
+
 **Thursday, February 10, 2022:** </br>
 Worked on swagger and created a swagger project repo.
 
