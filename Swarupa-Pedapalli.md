@@ -1,3 +1,30 @@
+**Thursday, February 24, 2022:** </br>
+Added codacy Badge , and gone through google analytics.Went through sonar cloud as the quality gate is failed
+
+**Wednesday, February 23, 2022:** </br>
+Worked on few errors locally and edited images and modified the readme in the repo.
+
+**Friday, February 18, 2022:** </br>
+Worked on the Google analytics, and codacy along with my teammate.
+
+**Thursday, February 17, 2022:** </br>
+Worked on fixing few errors locally. Worked on the pipelines in heroku, github actions and sonar cloud.
+
+**Monday, February 14, 2022:** </br>
+Tried out how to add auth0 to our .net project and researched about DocFx code documentation.
+
+**Saturday, February 12, 2022:** </br>
+Worked on sorting out few errors locally.Had deployment issues 
+
+**Thursday, February 10, 2022:** </br>
+Worked on test coverage and completed swagger along with my teammate. Resolved errors locally.
+
+**Tuesday, February 8, 2022:** </br>
+Worked on generating a swagger doc.
+
+**Friday, February 4, 2022:** </br>
+I created a separate project repo and hosted a site for fitness track doc.
+
 **Wednesday, February 9, 2022:** I've have done the test coverage for the project fitness track.
 
 **Thursday, February 3, 2022:** I've dealt with models, style sheets and HTML.
@@ -14,4 +41,4 @@
 
 **Tuesday, January 18, 2022:** </br> I created a group repo, and I worked on writing README ,created a personal wiki page where I wrote about myself and linked to the group organization. And I updated all the 11 milestones that are required for this project. 
 
-**Swarupa Pedapalli** - Who learned many knowledgeable areas while pursuing Master's in computer science. I have gained knowledge in basic Java, SQL, Spring Boot framework. In the process of completing project(Hand In Hand Out) in GDP1 I have learnt angular, Java and usage of Git. Using the all resources and knowledge I gained, will be used in this project(Fitness Track) with additional features. In this project we are working on the new stack  C#, .NET and MongoDb to give our best output.
+**Swarupa Pedapalli** - Who learned many knowledgeable areas while pursuing Master's in computer science. I have gained knowledge in basic Java, SQL, Spring Boot framework. In the process of completing project(Hand In Hand Out) in GDP1 I have learnt angular, Java and usage of Git. Using the all resources and knowledge I gained, will be used in this project(Fitness Track) with additional features. In this project we are working on the new stack  C#, .NET and Sqlite to give our best output.
