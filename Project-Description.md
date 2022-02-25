@@ -1,6 +1,9 @@
 
 # Fitness Track App Wiki
-Fitness Track web application concentrates on the fitness activities of a user on the daily basis. Whenever user logins to the application, it displays days of the week. Once the user selects the day, it directs the user to that particular scheduled exercises for that day. If the user doesn't have any time or energy to complete the task on that day, they can schedule the task for their next available days and times. User can also customize the level of hardness. If the user completes the exercises on time without postponing it, the user will be rewarded with bonus points and will be notified that the task accomplished.
+
+**Fitness Track** web application concentrates on the fitness activities of a user on the daily basis. Whenever user logins to the application, it displays workout plans, body weight, goal, nutrition. When the user clicks workout plans user can add name of the plan, which day user exercise, session and activities where user adds their choice of interests. When user starts the session timer is set. And can pause the timer to rest. User can add their exercises throughout the week and workout. In bodyweight page, user can add the weight and user can see the graph. Similarly goal and nutrition is modified by user and the graph is displayed.
+
+
 
 ### USERS:
 The role of a user in this application is to sign up and login to the application, so that they can track their activities and levels of fitness to complete the To-Do list on time.
