@@ -1,20 +1,23 @@
+**Tuesday, March 01, 2022:** </br>
+Worked on resolving few issues in sonar cloud. Since Quality gate is failed
+
 **Thursday, February 24, 2022:** </br>
-Added codacy Badge , and gone through google analytics.Went through sonar cloud as the quality gate is failed
+Added codacy Badge , and gone through google analytics. Went through sonar cloud as the quality gate is failed
 
 **Wednesday, February 23, 2022:** </br>
 Worked on few errors locally and edited images and modified the readme in the repo.
 
 **Friday, February 18, 2022:** </br>
-Worked on the Google analytics, and codacy along with my teammate.
+Worked on the Google analytics, and Codacy along with my teammate.
 
 **Thursday, February 17, 2022:** </br>
-Worked on fixing few errors locally. Worked on the pipelines in heroku, github actions and sonar cloud.
+Worked on fixing few errors locally. Worked on the pipelines in Heroku, GitHub actions and sonar cloud.
 
 **Monday, February 14, 2022:** </br>
-Tried out how to add auth0 to our .net project and researched about DocFx code documentation.
+Tried out how to add auth0 to our .NET project and researched about DocFx code documentation.
 
 **Saturday, February 12, 2022:** </br>
-Worked on sorting out few errors locally.Had deployment issues 
+Worked on sorting out few errors locally. Had deployment issues 
 
 **Thursday, February 10, 2022:** </br>
 Worked on test coverage and completed swagger along with my teammate. Resolved errors locally.
