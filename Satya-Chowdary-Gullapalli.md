@@ -1,3 +1,6 @@
+**Tuesday, March 1, 2022:** </br>
+Along with my team mate worked on adding footer and image in the landing page.
+
 **Thursday, February 24, 2022:** </br>
 Added codacy Badge , and gone through google analytics.
 
