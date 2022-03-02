@@ -1,4 +1,7 @@
 **Tuesday, March 01, 2022:** </br>
+Worked on index.cshtml and layout page code to get image, footer  in the landing page.
+
+**Sunday, February 27, 2022:** </br>
 Worked on resolving few issues in sonar cloud. Since Quality gate is failed
 
 **Thursday, February 24, 2022:** </br>
