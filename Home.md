@@ -32,3 +32,19 @@ The main purpose of this application is to track the fitness activities of the u
 <br>Data host + type ‣ MySQl</br>
 <br>Front-end page plan ‣ CSHTML</br>
 <br>Front-end responsive design ‣ Bootstrap</br>
+
+### UI Sketches
+![Home page](https://user-images.githubusercontent.com/77767471/156865445-61e8093c-69da-460c-a3cf-f04a4b3a85a0.png)
+
+![Register](https://user-images.githubusercontent.com/77767471/156865457-30abb0de-244c-4b76-9ce4-708e46424c4c.png)
+
+![Login Page](https://user-images.githubusercontent.com/77767471/156865460-dd34de44-d4db-4d59-946d-d03e33c264fe.png)
+
+![Add Activity](https://user-images.githubusercontent.com/77767471/156865468-910a1a0f-acd3-4c28-a202-3286a86fe37c.png)
+
+![Bodyweight](https://user-images.githubusercontent.com/77767471/156865477-ff8a6885-eefb-4929-bf04-d5b252e97ef2.png)
+
+![Session Page](https://user-images.githubusercontent.com/77767471/156865486-2ac6fc8e-dabf-4696-a3c3-c1a324a3d576.png)
+
+![Week Plan](https://user-images.githubusercontent.com/77767471/156865492-a9d94a6e-60da-48a0-8ff0-454439460685.png)
+
