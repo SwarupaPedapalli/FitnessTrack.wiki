@@ -11,6 +11,8 @@ Worked on releasing the beta version and closed respective milestone.
 
 **Tuesday, March 01, 2022:** </br>
 Worked on index.cshtml and layout page code to get image, footer  in the landing page.
+![image](https://user-images.githubusercontent.com/77767471/159573880-651c7c1e-ba3f-4a68-a1f9-8da384d8dbfe.png)
+
 
 **Sunday, February 27, 2022:** </br>
 Worked on resolving few issues in sonar cloud. Since Quality gate is failed
