@@ -1,3 +1,12 @@
+**Monday, March 21, 2022:** </br>
+As we got error with database we tried to work on it locally. 
+
+**Wednesday, March 16, 2022:** </br>
+Along with my teammate did the review to the assigned team and closed that milestone
+
+**Friday, March 04, 2022:** </br>
+Worked on releasing the beta version and closed respective milestone.
+
 **Tuesday, March 01, 2022:** </br>
 Worked on index.cshtml and layout page code to get image, footer  in the landing page.
 
