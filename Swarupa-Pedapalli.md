@@ -1,3 +1,9 @@
+**Sunday, March 27, 2022:** </br>
+Completed DocFx along with my teammate. Worked on Auth0 by taking help of Giridhar but couldn't resolve it . We began Unit Testing along with my teammate
+
+**Thursday, March 24, 2022:** </br>
+Worked on Auth0. And worked on footer.
+
 **Monday, March 21, 2022:** </br>
 As we got error with database we tried to work on it locally. 
 ![image](https://user-images.githubusercontent.com/77767471/159573031-b83fe4f6-7acf-4741-ad89-75df02a94d5d.png)
