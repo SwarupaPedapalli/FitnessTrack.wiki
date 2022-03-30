@@ -34,7 +34,7 @@ The main purpose of this application is to track the fitness activities of the u
 <br>Front-end responsive design ‣ Bootstrap</br>
 
 ### UI Sketches
-![Home page](https://user-images.githubusercontent.com/77767471/156865445-61e8093c-69da-460c-a3cf-f04a4b3a85a0.png)
+![Home page](https://user-images.githubusercontent.com/77767471/160763507-5f81c91e-e1f9-49dd-88ad-6c1dd7f7d2b4.png)
 
 ![Register](https://user-images.githubusercontent.com/77767471/156865457-30abb0de-244c-4b76-9ce4-708e46424c4c.png)
 
