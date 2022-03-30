@@ -1,3 +1,6 @@
+**Tuesday, March 29, 2022:** </br>
+Updated the images in RFP. Got some issues while cloning so reverted back and resolved all the commits. Finished swagger api and edited footer along with my teammate
+
 **Sunday, March 27, 2022:** </br>
 Worked on auth0..And its still  not working . We took help of Giridhar, but couldn't resolve the error
 
