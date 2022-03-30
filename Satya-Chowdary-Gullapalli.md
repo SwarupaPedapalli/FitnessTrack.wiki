@@ -4,11 +4,14 @@ Updated the images in RFP. Got some issues while cloning so reverted back and re
 **Sunday, March 27, 2022:** </br>
 Worked on auth0..And its still  not working . We took help of Giridhar, but couldn't resolve the error
 
-**Tuesday, March 21, 2022:** </br>
+**Thursday, March 24, 2022:** </br>
+Worked on AuthO ,couldn't resolve.
+
+**Monday, March 21, 2022:** </br>
 As we got error with database we tried to work on it locally and deploy once again.  Started Unit Testing along with my teammate.
 
-**Tuesday, March 24, 2022:** </br>
-Worked on AuthO ,couldn't resolve.
+**Friday, March 18, 2022:** </br>
+Worked locally resolving the footer issues.
 
 **Tuesday, March 16, 2022:** </br>
 Along with my teammate did the review to the assigned team and closed that milestone
