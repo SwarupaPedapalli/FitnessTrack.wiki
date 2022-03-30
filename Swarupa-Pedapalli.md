@@ -1,5 +1,5 @@
 **Tuesday, March 29, 2022:** </br>
-Reverted few changes and updated the code . Edited footer. Completed swagger API and closed the issue.
+Reverted few changes and updated the code . Edited footer. Completed swagger API and closed the issue.  Resolved the merge conflicts
 
 **Sunday, March 27, 2022:** </br>
 Completed DocFx along with my teammate. Worked on Auth0 by taking help of Giridhar but couldn't resolve it . We began Unit Testing along with my teammate
