@@ -34,17 +34,31 @@ The main purpose of this application is to track the fitness activities of the u
 <br>Front-end responsive design ‣ Bootstrap</br>
 
 ### UI Sketches
-![Home page](https://user-images.githubusercontent.com/77767471/160763507-5f81c91e-e1f9-49dd-88ad-6c1dd7f7d2b4.png)
 
-![Register](https://user-images.githubusercontent.com/77767471/156865457-30abb0de-244c-4b76-9ce4-708e46424c4c.png)
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (12)](https://user-images.githubusercontent.com/77767471/160766050-1dfb6dc0-4e45-46a0-93ec-015c2ae6f110.jpeg)
 
-![Login Page](https://user-images.githubusercontent.com/77767471/156865460-dd34de44-d4db-4d59-946d-d03e33c264fe.png)
+![WhatsApp Image 2022-03-30 at 1 24 50 AM](https://user-images.githubusercontent.com/77767471/160765630-b856615b-bfdb-4b6a-a95b-f86b1e831d6b.jpeg)
 
-![Add Activity](https://user-images.githubusercontent.com/77767471/156865468-910a1a0f-acd3-4c28-a202-3286a86fe37c.png)
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (1)](https://user-images.githubusercontent.com/77767471/160765652-d3046f5b-6c60-4e52-97a6-8c6942b29657.jpeg)
 
-![Bodyweight](https://user-images.githubusercontent.com/77767471/156865477-ff8a6885-eefb-4929-bf04-d5b252e97ef2.png)
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (2)](https://user-images.githubusercontent.com/77767471/160765672-f6ce73d8-3b67-4e46-930c-b0c0ce3d26ec.jpeg)
 
-![Session Page](https://user-images.githubusercontent.com/77767471/156865486-2ac6fc8e-dabf-4696-a3c3-c1a324a3d576.png)
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (3)](https://user-images.githubusercontent.com/77767471/160765696-37c52d07-ef3a-42c3-8619-e9c8213c1bbe.jpeg)
 
-![Week Plan](https://user-images.githubusercontent.com/77767471/156865492-a9d94a6e-60da-48a0-8ff0-454439460685.png)
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (4)](https://user-images.githubusercontent.com/77767471/160765722-f0256105-973b-4d57-9ea4-1bae39096c41.jpeg)
+
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (5)](https://user-images.githubusercontent.com/77767471/160765753-745fde1b-db61-4e64-a6a7-bb157eebfe2d.jpeg)
+
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (6)](https://user-images.githubusercontent.com/77767471/160765774-ac08b450-5bf2-4166-b0be-bb706c556636.jpeg)
+
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (7)](https://user-images.githubusercontent.com/77767471/160765797-d8edb618-3a12-44d1-ae97-6c4b21a40bfb.jpeg)
+
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (8)](https://user-images.githubusercontent.com/77767471/160765825-22fe06ed-542c-48f3-868c-b8d8650d3cad.jpeg)
+
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (9)](https://user-images.githubusercontent.com/77767471/160765843-20fc1e7e-e6ef-4ae1-9469-17376008f6fb.jpeg)
+
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (10)](https://user-images.githubusercontent.com/77767471/160765866-1a3bafd5-70ee-4d8b-ac01-29b09b77e0c7.jpeg)
+
+![WhatsApp Image 2022-03-30 at 1 24 50 AM (11)](https://user-images.githubusercontent.com/77767471/160765886-80958169-8aca-4b03-ba40-07e195b99588.jpeg)
+
 
