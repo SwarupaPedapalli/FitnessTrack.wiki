@@ -13,10 +13,10 @@ As we got error with database we tried to work on it locally and deploy once aga
 **Friday, March 18, 2022:** </br>
 Worked locally resolving the footer issues.
 
-**Tuesday, March 16, 2022:** </br>
+**Wednesday, March 16, 2022:** </br>
 Along with my teammate did the review to the assigned team and closed that milestone
 
-**Tuesday, March 4, 2022:** </br>
+**Friday, March 4, 2022:** </br>
 Worked on releasing the beta version and closed respective milestone.
 
 **Tuesday, March 1, 2022:** </br>
