@@ -1,3 +1,9 @@
+**Friday, April 1, 2022:** </br>
+Resubmitted initial testing and documentation sites assignment. Worked on unit testing and pushed code into the repo and updated the README along with my teammate. Final version is to be released.
+
+**Wednesday, March 30, 2022:** </br>
+Tried resolving the Auth0 issues with the help of Giridhar, but couldn't resolve it. Worked on Unit Testing locally.
+
 **Tuesday, March 29, 2022:** </br>
 Updated the images in RFP. Got some issues while cloning so reverted back and resolved all the commits. Finished swagger api and edited footer along with my teammate
 
