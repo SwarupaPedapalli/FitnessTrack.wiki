@@ -1,3 +1,9 @@
+**Friday, April 01, 2022:** </br>
+Resubmitted initial testing and documentation sites assignment. Worked on unit testing and pushed code into the repo and updated the README along with my teammate. Final version is to be released.
+
+**Wednesday, March 30, 2022:** </br>
+Spoke with Manideep and Giridhar regarding auth0 and closed all the issues. Worked on Unit Testing 
+
 **Tuesday, March 29, 2022:** </br>
 Reverted few changes and updated the code . Edited footer. Completed swagger API and closed the issue.  Resolved the merge conflicts
 
@@ -21,7 +27,6 @@ Worked on releasing the beta version and closed respective milestone.
 **Tuesday, March 01, 2022:** </br>
 Worked on index.cshtml and layout page code to get image, footer  in the landing page.
 ![image](https://user-images.githubusercontent.com/77767471/159573880-651c7c1e-ba3f-4a68-a1f9-8da384d8dbfe.png)
-
 
 **Sunday, February 27, 2022:** </br>
 Worked on resolving few issues in sonar cloud. Since Quality gate is failed
@@ -50,10 +55,10 @@ Worked on test coverage and completed swagger along with my teammate. Resolved e
 **Tuesday, February 8, 2022:** </br>
 Worked on generating a swagger doc.
 
-**Friday, February 4, 2022:** </br>
+**Saturday, February 5, 2022:** </br>
 I created a separate project repo and hosted a site for fitness track doc.
 
-**Wednesday, February 9, 2022:** I've have done the test coverage for the project fitness track.
+**Friday, February 4, 2022:** I've have done the test coverage for the project fitness track.
 
 **Thursday, February 3, 2022:** I've dealt with models, style sheets and HTML.
 
